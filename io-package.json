@@ -85,7 +85,6 @@
     },
     "tier": 3,
     "platform": "Javascript/Node.js",
-    "main": "main.js",
     "icon": "botslab360.png",
     "enabled": true,
     "extIcon": "https://raw.githubusercontent.com/TA2k/ioBroker.botslab360/main/admin/botslab360.png",
